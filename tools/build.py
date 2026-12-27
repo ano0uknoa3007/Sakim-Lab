@@ -243,7 +243,7 @@ HERO_PICS = TORCH
 YEARS = {"bicaense": 2002, "clube-ferroviario": 2010, "a-tabacaria": 2015, "social-b": 2018, "so-what": 2024}
 # the photo inside the headline: only the three bars that look best, alternating
 HEADLINE_PICS = [("a-tabacaria", "balcao"), ("so-what", "abobada-acesa"), ("social-b", "bar-violeta"),
-                 ("a-tabacaria", "fachada"), ("so-what", "telefone-vermelho"), ("social-b", "torneiras"),
+                 ("a-tabacaria", "fachada"), ("so-what", "telefone-vermelho"), ("social-b", "bules"),
                  ("a-tabacaria", "sala-a-noite"), ("so-what", "sala-cheia"), ("social-b", "lustre"),
                  ("a-tabacaria", "ultima-luz"), ("so-what", "tunel-vermelho"), ("social-b", "balcao-rosas")]
 # a name starting "arquivo/" is a photo from that project's archive (assets/img/lugares/<project>/arquivo/)
@@ -416,7 +416,7 @@ def build_home():
   </section>"""
 
     # PROCESS: an evening, from 18:00 to opening; the steps lie along one line and the section goes from day to night
-    times = ["10:00", "10:30", "11:30", "12:30", "13:30"]
+    times = ["10:00", "10:30", "11:00", "12:00", "13:00"]
     steps = []
     for i, ((n, d), hour) in enumerate(zip(PROCESS["steps"], times)):
         steps.append(f"""
