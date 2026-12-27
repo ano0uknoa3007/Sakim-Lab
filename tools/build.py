@@ -243,8 +243,8 @@ HERO_PICS = TORCH
 YEARS = {"bicaense": 2002, "clube-ferroviario": 2010, "a-tabacaria": 2015, "social-b": 2018, "so-what": 2024}
 # the photo inside the headline: only the three bars that look best, alternating
 HEADLINE_PICS = [("a-tabacaria", "balcao"), ("so-what", "abobada-acesa"), ("social-b", "bar-violeta"),
-                 ("a-tabacaria", "fachada"), ("so-what", "telefone-vermelho"), ("social-b", "bartenders"),
-                 ("a-tabacaria", "sala-a-noite"), ("so-what", "sala-cheia"), ("social-b", "musica"),
+                 ("a-tabacaria", "fachada"), ("so-what", "telefone-vermelho"), ("social-b", "torneiras"),
+                 ("a-tabacaria", "sala-a-noite"), ("so-what", "sala-cheia"), ("social-b", "lustre"),
                  ("a-tabacaria", "ultima-luz"), ("so-what", "tunel-vermelho"), ("social-b", "balcao-rosas")]
 # a name starting "arquivo/" is a photo from that project's archive (assets/img/lugares/<project>/arquivo/)
 CONTACT_PICS = [("so-what", "arquivo/img-502"), ("so-what", "mesa-posta"), ("a-tabacaria", "espuma"), ("so-what", "telefone-vermelho")]
