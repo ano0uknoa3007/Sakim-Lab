@@ -22,7 +22,7 @@ from content import (NAV, START, HERO, STUDIO, SERVICES, PROJECTS, PROJECT_TEXT,
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BY_SLUG = {p["slug"]: p for p in PLACES}
 EMAIL = "studiosakimlab@gmail.com"
-INSTAGRAM = "sakimlab"
+INSTAGRAM = "moraismikas"
 # His WhatsApp number in international format, digits only.
 # Visitors can send their request on WhatsApp or by email; while this is empty only email is offered.
 WHATSAPP = "351913915323"
