@@ -629,3 +629,6 @@ html.intro-on body { overflow: hidden; }
   .contact-grid { margin-top: 28px; gap: 28px; }
   .foot { padding-bottom: 96px; }
 }
+
+/* long button labels wrap on phones instead of pushing the page wider */
+@media (max-width: 600px) { .btn { max-width: 100%; height: auto; min-height: 64px; white-space: normal; text-align: left; line-height: 1.3; } }
