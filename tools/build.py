@@ -582,7 +582,7 @@ def build_place(slug, n):
       {map_snapshot(slug)}
     </div>
     <section class="gallery" aria-label="Fotografias">{"".join(frames)}
-    </section>
+    </section>{f'<p class="mono photo-credit">{t("Fotografia", "Photography")}: {esc(p["credit"])}</p>' if p.get("credit") else ""}
   </div>
 """
     return shell("lugar", root, f"{tx['name']} — Sakim Lab", tx["desc"][0], body)
