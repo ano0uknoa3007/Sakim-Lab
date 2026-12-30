@@ -500,6 +500,7 @@ PLACES = [
         "range": (197, 201),
         "logo": 547,
         "cover": "sala-de-dia",
+        "credit": "Arlindo Camacho",
         "line": {
             "pt": "Uma tasca onde a cozinha da África Ocidental se senta à mesa portuguesa.",
             "en": "A tasca where West African cooking sits down at a Portuguese table.",

@@ -61,6 +61,7 @@ tools/
 
 - **Where it is:** `GEO` in `tools/places.py` (coordinates, zoom, and `pin`, `area` or nothing while the address is unknown). The map is drawn with MapLibre (`assets/js/maplibre-gl.js`, loaded only when a map comes into view) from OpenFreeMap: free, no API key, fine for commercial use. It is a still picture, not draggable.
 - **Which services it had:** `SERVICES_DONE` in `tools/places.py`, e.g. `"some-project": ["A", "B"]`. Projects not listed had all four.
+- **Photographer's credit:** `"credit"` on the place in `tools/places.py`; shown under its photos.
 - **Photo sizes:** photos that were sharp to begin with are shown larger. Their original sizes are in `tools/photo_sizes.json`.
 
 ## Adding or changing photos

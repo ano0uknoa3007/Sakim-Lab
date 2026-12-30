@@ -636,3 +636,4 @@ html.intro-on body { overflow: hidden; }
 .g img[src$="afro-taska/espetadas.jpg"]{object-position:50% 78%}
 .g img[src$="afro-taska/mesa-posta.jpg"]{object-position:50% 80%}
 .g img[src$="a-tabacaria/garrafa-da-casa.jpg"]{object-position:50% 82%}
+.photo-credit{padding:clamp(14px,1.6vw,22px) var(--gutter) 0;margin:0}
