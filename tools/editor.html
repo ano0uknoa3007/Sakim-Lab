@@ -84,7 +84,7 @@ html.sk-editing img[data-sk-img].sk-changed{outline-color:#2b8a3e}
 </div>
 <div id="sk-photos" role="dialog" aria-label="Fotos" hidden>
   <div class="top"><h3>Fotos</h3><button type="button" class="ghost" id="sk-photos-close">Fechar</button></div>
-  <p>Abra um projecto para ver as suas fotos. Pode trocar cada foto por outra do seu computador ou do arquivo do site, apagá-la, ou juntar fotos novas (até 20 por projecto).</p>
+  <p>Abra um projecto para ver as suas fotos. Pode trocar cada foto por outra do seu computador ou do arquivo do site, apagá-la, ou juntar fotos novas (até 40 por projecto).</p>
   <div id="sk-photo-list"></div>
 </div>
 <div id="sk-arch" hidden>
@@ -124,7 +124,7 @@ html.sk-editing img[data-sk-img].sk-changed{outline-color:#2b8a3e}
   var edits = {}, photos = {}, colors = {}, editing = false, confirmClear = false, pickFor = null;
   function readLS(k) { try { return JSON.parse(localStorage.getItem(k) || '{}') || {}; } catch (e) { return {}; } }
   function writeLS(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
-  var notice = '', DKEY = 'sakim-deleted', deleted = {}, AKEY = 'sakim-added', added = {}, addedData = {}, MAXP = 20;
+  var notice = '', DKEY = 'sakim-deleted', deleted = {}, AKEY = 'sakim-added', added = {}, addedData = {}, MAXP = 40;
   edits = readLS(KEY); colors = readLS(CKEY); deleted = readLS(DKEY); added = readLS(AKEY);
   /* the photos kept in the site's archive (assets/img/lugares/<project>/arquivo/), by project */
   var ARCHIVE = {}; try { ARCHIVE = JSON.parse(document.getElementById('sk-archive').textContent); } catch (e) {}
